@@ -11,7 +11,7 @@ const Stack = createNativeStackNavigator();
 export default function App() {
   return (
     <NavigationContainer>
-      <Stack.Navigator>
+      <Stack.Navigator initialRouteName="Inicio">
         <Stack.Screen name="Inicio" component={InicioScreen} />
         <Stack.Screen name="Productos" component={ProductosScreen} />
         <Stack.Screen name="Contacto" component={ContactoScreen} />
@@ -19,3 +19,4 @@ export default function App() {
     </NavigationContainer>
   );
 }
+
